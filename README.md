@@ -64,6 +64,7 @@ The Excel workbook includes:
 - 2 zero product cost values identified for verification.
 
 ## 7. Power BI Dashboard
+![Power BI Dashboard](Powerbi%20dashboard.png)
 An interactive Power BI dashboard was developed to present important sales metrics and business performance.
 
 The dashboard includes KPI cards, sales trends, category and country analysis, and top product analysis.
