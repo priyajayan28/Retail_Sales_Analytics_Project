@@ -74,12 +74,23 @@ The dashboard includes KPI cards, sales trends, category and country analysis, a
 
 The Power BI file and dashboard screenshot are included in this repository.
 
-## 8. Key Business Findings
-- Bikes account for the largest share of sales.
-- Accessories and Clothing contribute smaller amounts compared with Bikes.
-- The United States and Australia are the leading countries by sales in the Excel analysis.
-- Product-level analysis helps identify the highest-revenue-generating products.
-- Monthly sales analysis helps understand changes in sales over time.
+## 8. Key Business Insights
+
+Based on the sales analysis, the following insights were identified:
+
+1. **Total Sales:** The business generated total sales of 29,356,250.
+
+2. **Category Performance:** Bikes generated 28,316,272 in sales, making them the highest-performing category. Accessories generated 700,262, while Clothing generated 339,716.
+
+3. **Country Performance:** The United States recorded the highest sales at 9,162,327, followed closely by Australia at 9,060,172.
+
+4. **Top Product:** Mountain-200 Black-46 was the highest-revenue product in the Top Products analysis, generating 1,373,454.
+
+5. **Monthly Sales:** December 2013 recorded the highest monthly sales in the Excel analysis, reaching 1,874,128.
+
+6. **Data Quality:** The analysis identified 19 missing order dates, 7 blank product maintenance values and 2 products with zero cost values.
+
+
 
 ## 9. Business Recommendations
 - Continue monitoring the performance of the Bikes category.
