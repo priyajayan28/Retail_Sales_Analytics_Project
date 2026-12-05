@@ -46,6 +46,9 @@ The Excel workbook contains approximately:
 - Customer spending segmentation.
 
 ## 6. Excel Analysis
+### Excel Dashboard
+
+![Excel Dashboard](Excel%20Dashboard.png)
 The Excel workbook includes:
 - Data quality checks.
 - Customer, sales and product datasets.
